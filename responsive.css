@@ -1,0 +1,36 @@
+@media (max-width:980px){.portal-shell{grid-template-columns:1fr;gap:10px}.brand,.actions{justify-content:center}.icon-dock{justify-content:center}.hero,.split-section,.contact-layout,.calendar-layout,.map-section,.login-card{grid-template-columns:1fr}.hero{padding-top:80px}.stats-grid,.card-grid,.values-grid,.detail-grid,.widget-grid,.year-board{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.mega-grid{grid-template-columns:1fr 1fr}main{padding-top:190px}.dashboard-layout{grid-template-columns:1fr!important}.dashboard-sidebar{position:static!important}}@media (max-width:640px){main{width:min(100% - 20px, var(--max));padding-top:210px}.portal-shell{top:8px;width:calc(100% - 16px)}.brand span:last-child{max-width:210px}.actions{flex-wrap:wrap}.hero h1,.page-hero h1{font-size:2.35rem}.stats-grid,.card-grid,.values-grid,.detail-grid,.widget-grid,.year-board,.footer-grid,.mega-grid{grid-template-columns:1fr}.search-panel,.newsletter form,.filter-bar,.announcement-band{flex-direction:column}.hero-media{min-height:280px}.section-head{display:block}.form-row{display:grid}.calendar-grid span{padding:8px 4px}.countdown{width:100%;justify-content:center}.countdown span{width:48px;height:48px}.footer-grid{gap:8px}}@media print{.portal-shell,.mega-menu,.site-footer,.scroll-progress,.cursor-glow,.primary-btn{display:none!important}main{padding:0;width:100%}body{background:#fff;color:#000}.schedule-wrap{box-shadow:none}}
+
+@media (max-width:980px){
+  .portal-shell{position:absolute}
+  .hero{min-height:auto}
+  .hero-media{min-height:360px}
+  .dashboard-panels{grid-template-columns:1fr!important}
+  .media-frame{min-height:130px}
+}
+
+@media (max-width:640px){
+  .brand-logo{width:42px;height:42px}
+  .icon-dock{width:100%;justify-content:space-between}
+  .nav-icon{width:40px;height:40px}
+  .actions .chip,.actions .profile-link{padding:9px 10px}
+  .hero{gap:22px}
+  .hero-media{min-height:260px}
+  .card{min-height:auto}
+  .card .media-frame{height:138px;min-height:138px}
+  .footer-logo{width:52px;height:52px}
+  .schedule-wrap{margin-inline:-10px;border-radius:0;border-inline:0}
+  .timetable th,.timetable td{padding:12px}
+  .session{min-width:170px}
+  .dashboard-layout{width:min(100% - 20px,1320px);padding-top:210px}
+}
+
+@media (max-width:760px){
+  .student-admin-toolbar{padding:12px}
+  .student-admin-toolbar .filter-bar{display:grid;grid-template-columns:1fr}
+  .student-admin-actions{display:grid;grid-template-columns:1fr 1fr}
+  .student-table{border-inline:0;border-radius:0;margin-inline:-10px;width:calc(100% + 20px)}
+  .student-dialog form,.student-detail-grid{grid-template-columns:1fr!important}
+  .student-actions{min-width:260px}
+  .fab-stack{right:12px;bottom:72px}
+  .fab-stack a,.fab-stack button{width:42px;height:42px}
+}
