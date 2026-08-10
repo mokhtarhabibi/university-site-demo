@@ -84,7 +84,7 @@ npx serve .
 
 ## Deploy
 
-Ready for **Netlify** (see `netlify.toml` with security & cache headers) — drag-and-drop the folder or connect the repo. `publish = "."`
+Pure static site — host it on any static hosting provider (GitHub Pages, Vercel, any web server, or a simple drag-and-drop host). No build step required.
 
 ---
 
@@ -95,6 +95,6 @@ Ready for **Netlify** (see `netlify.toml` with security & cache headers) — dra
 | Frontend | HTML5, CSS3, Vanilla JavaScript |
 | Icons | Font Awesome 6.5.2 (CDN) |
 | Storage | `localStorage` (theme, language, auth state, student data) |
-| Deployment | Static hosting — Netlify-ready |
+| Deployment | Static hosting (any provider) |
 | Languages | English + Arabic (full RTL) |
 | Themes | Light / Dark / Hello Kitty pink |
